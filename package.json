@@ -1,0 +1,14 @@
+{
+  "name": "scraper-licitacoes-local",
+  "version": "1.0.0",
+  "description": "Ambiente de teste para scrapers de licitação",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test:bb": "node src/scrapers/bb.js",
+    "test:portal": "node src/scrapers/portalCompras.js"
+  },
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  }
+}

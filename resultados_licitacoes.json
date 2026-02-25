@@ -1,0 +1,330 @@
+{
+  "ultima_atualizacao": "2026-02-24T18:44:05.483Z",
+  "dados": [
+    {
+      "portal": "Banco do Brasil",
+      "itens": [
+        {
+          "data_hora": "17/02/2025 10:00:11",
+          "participante": "SISTEMA",
+          "mensagem": "Começou a disputa do lote."
+        },
+        {
+          "data_hora": "17/02/2025 10:00:11",
+          "participante": "SISTEMA",
+          "mensagem": "A melhor proposta foi de R$ 148.000,00 que é o menor valor ofertado para este lote."
+        },
+        {
+          "data_hora": "17/02/2025 10:00:11",
+          "participante": "SISTEMA",
+          "mensagem": "Em atendimento do Acórdão do TCU nº 1216/2014 - Plenário, poderá ser demandado o preenchimento de CAPTCHA entre os lances de um mesmo fornecedor."
+        },
+        {
+          "data_hora": "17/02/2025 10:00:11",
+          "participante": "SISTEMA",
+          "mensagem": "O valor mínimo entre lances do próprio fornecedor em relação ao seu último lance deverá ser de R$ 0,01."
+        },
+        {
+          "data_hora": "17/02/2025 10:00:11",
+          "participante": "SISTEMA",
+          "mensagem": "No modo de disputa aberto e fechado, a etapa de envio de lances da sessão pública terá duração de quinze minutos."
+        },
+        {
+          "data_hora": "17/02/2025 10:00:11",
+          "participante": "SISTEMA",
+          "mensagem": "Após esse tempo, entraremos na fase de fechamento iminente de lances, essa fase se encerrará após transcorrido o período de até dez minutos, aleatoriamente determinado."
+        },
+        {
+          "data_hora": "17/02/2025 10:00:11",
+          "participante": "SISTEMA",
+          "mensagem": "As empresas classificadas, conforme regra desta modalidade de disputa, serão convocadas para fase de lance final e fechada."
+        },
+        {
+          "data_hora": "17/02/2025 10:00:11",
+          "participante": "SISTEMA",
+          "mensagem": "O fornecedor autor da melhor oferta e todos os autores das ofertas que ficaram em valores de até dez por cento superiores à melhor oferta,..."
+        },
+        {
+          "data_hora": "17/02/2025 10:00:11",
+          "participante": "SISTEMA",
+          "mensagem": "...estarão habilitados para ofertar um lance final e fechado dentro do prazo de até cinco minutos, sendo sigiloso até o encerrado deste prazo."
+        },
+        {
+          "data_hora": "17/02/2025 10:00:11",
+          "participante": "SISTEMA",
+          "mensagem": "Na ausência de, no mínimo, três ofertas nas condições acima, os fornecedores dos melhores lances subsequentes, na ordem de classificação, até o máximo de três, ..."
+        },
+        {
+          "data_hora": "17/02/2025 10:00:11",
+          "participante": "SISTEMA",
+          "mensagem": "...poderão oferecer um lance final e fechado em até cinco minutos, que será sigiloso até o encerramento do prazo."
+        },
+        {
+          "data_hora": "17/02/2025 10:00:11",
+          "participante": "SISTEMA",
+          "mensagem": "Encerrados o prazo o sistema ordenará os lances em ordem crescente de vantajosidade."
+        },
+        {
+          "data_hora": "17/02/2025 10:00:11",
+          "participante": "SISTEMA",
+          "mensagem": "Na ausência de lance final e fechado, haverá o reinício da etapa fechada para que os demais fornecedores, até o máximo de três, na ordem de classificação, possam ofertar um lance final e fechado em até cinco minutos,..."
+        },
+        {
+          "data_hora": "17/02/2025 10:00:11",
+          "participante": "SISTEMA",
+          "mensagem": "...que será sigiloso até o encerramento deste prazo."
+        },
+        {
+          "data_hora": "17/02/2025 10:13:00",
+          "participante": "SISTEMA",
+          "mensagem": "Prezados, estamos próximo ao encerramento do tempo de 15 minutos para a fase de envio de lances."
+        },
+        {
+          "data_hora": "17/02/2025 10:13:00",
+          "participante": "SISTEMA",
+          "mensagem": "Após esse tempo, entraremos na fase de fechamento iminente de lances, essa fase se encerrará após transcorrido o período de até dez minutos, aleatoriamente determinado."
+        },
+        {
+          "data_hora": "17/02/2025 10:15:00",
+          "participante": "SISTEMA",
+          "mensagem": "Prezados, entramos na fase de fechamento iminente. Essa fase poderá ser encerrada de forma automática e aleatória pelo sistema a qualquer momento, não ultrapassando o tempo máximo de 10 minutos."
+        },
+        {
+          "data_hora": "17/02/2025 10:24:10",
+          "participante": "SISTEMA",
+          "mensagem": "O tempo randômico foi encerrado, sendo decorrido 9 minutos e 10 segundos nesta fase."
+        },
+        {
+          "data_hora": "17/02/2025 10:24:10",
+          "participante": "SISTEMA",
+          "mensagem": "Prezados, em instantes será iniciada a fase de lances fechado. As empresas classificadas conforme regra desta modalidade de disputa serão convocadas para fase de lance final e fechada."
+        },
+        {
+          "data_hora": "17/02/2025 10:24:10",
+          "participante": "SISTEMA",
+          "mensagem": "Os lances finais e fechados poderão ser encaminhados daqui 1 minuto."
+        },
+        {
+          "data_hora": "17/02/2025 10:24:10",
+          "participante": "SISTEMA",
+          "mensagem": "Neste momento, o fornecedor autor da melhor oferta e todos os autores das ofertas que ficaram em valores de até dez por cento superiores à melhor oferta,"
+        },
+        {
+          "data_hora": "17/02/2025 10:24:10",
+          "participante": "SISTEMA",
+          "mensagem": "(...) estarão habilitados para ofertar um lance final e fechado dentro do prazo de até cinco minutos, sendo sigiloso até o encerrado deste prazo."
+        },
+        {
+          "data_hora": "17/02/2025 10:24:10",
+          "participante": "SISTEMA",
+          "mensagem": "Na ausência de, no mínimo, três ofertas nas condições acima, os fornecedores dos melhores lances subsequentes, na ordem de classificação, até o máximo de três,"
+        },
+        {
+          "data_hora": "17/02/2025 10:24:10",
+          "participante": "SISTEMA",
+          "mensagem": "(...) poderão oferecer um lance final e fechado em até cinco minutos, que será sigiloso até o encerramento do prazo."
+        },
+        {
+          "data_hora": "17/02/2025 10:24:10",
+          "participante": "SISTEMA",
+          "mensagem": "Encerrado o prazo o sistema ordenará os lances em ordem crescente de vantajosidade."
+        },
+        {
+          "data_hora": "17/02/2025 10:24:10",
+          "participante": "SISTEMA",
+          "mensagem": "Na ausência de lance final e fechado, haverá o reinício da etapa fechada para que os demais fornecedores, até o máximo de três, na ordem de classificação,"
+        },
+        {
+          "data_hora": "17/02/2025 10:24:10",
+          "participante": "SISTEMA",
+          "mensagem": "(...) possam ofertar um lance final e fechado em até cinco minutos, que será sigiloso até o encerramento deste prazo."
+        },
+        {
+          "data_hora": "17/02/2025 10:25:10",
+          "participante": "SISTEMA",
+          "mensagem": "TOTAL SUPP SUPORTE E SERVICOS LTDA, está convocado para ofertar um lance final e fechado em até cinco minutos, que será sigiloso até o encerramento deste prazo."
+        },
+        {
+          "data_hora": "17/02/2025 10:25:10",
+          "participante": "SISTEMA",
+          "mensagem": "F ALVES DE QUEIROZ, está convocado para ofertar um lance final e fechado em até cinco minutos, que será sigiloso até o encerramento deste prazo."
+        },
+        {
+          "data_hora": "17/02/2025 10:25:10",
+          "participante": "SISTEMA",
+          "mensagem": "N M SERVICOS DE ESTACIONAMENTOS LTDA, está convocado para ofertar um lance final e fechado em até cinco minutos, que será sigiloso até o encerramento deste prazo."
+        },
+        {
+          "data_hora": "17/02/2025 10:30:10",
+          "participante": "SISTEMA",
+          "mensagem": "A disputa foi encerrada. O melhor valor oferecido foi de R$ 119.900,00."
+        },
+        {
+          "data_hora": "17/02/2025 10:34:05",
+          "participante": "PREGOEIRO",
+          "mensagem": "Prezado arrematante, solicito acostar os documentos de proposta e habilitação conforme edital, até as 13h30, nesta plataforma. Em tempo, devido ao curto prazo para contratação, remarco a sessão para hoje, às 14h00."
+        },
+        {
+          "data_hora": "17/02/2025 13:41:45",
+          "participante": "FORNECEDOR",
+          "mensagem": "Sr. Pregoeiro, gostaria de saber se o arrematante anexou no site conforme vossa solicitação às 10:34 \"Prezado arrematante, solicito acostar os documentos de proposta e habilitação conforme edital, até as 13h30, nesta plataforma\"... ?"
+        },
+        {
+          "data_hora": "17/02/2025 13:43:58",
+          "participante": "FORNECEDOR",
+          "mensagem": "Pois não constatamos nenhum anexo na plataforma, portanto procede sua desclassificação e convocação do próximo classificado?"
+        },
+        {
+          "data_hora": "17/02/2025 13:57:17",
+          "participante": "PREGOEIRO",
+          "mensagem": "Prezados licitantes, informo que foi realizado o acostamento dos documentos do arrematante ao processo."
+        },
+        {
+          "data_hora": "17/02/2025 13:59:38",
+          "participante": "FORNECEDOR",
+          "mensagem": "Mas não seria até 13:30? Consta que foi anexado 13:55, ou seja de forma intempestiva. \"NM Estacionamento.pdf 17/02/2025 - 13:55:24 item 2. NM Estacionamento.pdf. 17/02/2025 - 13:55:24. Concluído Baixar"
+        },
+        {
+          "data_hora": "17/02/2025 14:04:05",
+          "participante": "PREGOEIRO",
+          "mensagem": "Prezados, informo reabertura da sessão hoje, 17 de fevereiro de 2025, às 17h00."
+        },
+        {
+          "data_hora": "17/02/2025 14:11:53",
+          "participante": "PREGOEIRO",
+          "mensagem": "Prezado TOTAL SUPP SUPORTE E SERVICOS LTDA, o período que o senhor observa é do upload por este pregoeiro. Consta entre os documentos também os horários de upload pela empresa arrematante (documento \"Novo Licitações-e.pdf\")."
+        },
+        {
+          "data_hora": "17/02/2025 14:19:15",
+          "participante": "FORNECEDOR",
+          "mensagem": "Toda a documentação foi anexada antes do prazo estabelecido"
+        },
+        {
+          "data_hora": "17/02/2025 14:22:40",
+          "participante": "PREGOEIRO",
+          "mensagem": "Prezada arrematante, solicito, em caráter de diligência, a apresentação do balanço patrimonial e demonstração de resultado do SPED, em conformidade com o item \"8.2.1.3 b.4\" do Termo de Referência, visto que não foi possível observar estas (...)"
+        },
+        {
+          "data_hora": "17/02/2025 14:22:50",
+          "participante": "PREGOEIRO",
+          "mensagem": "(...) informações na documentação anexada. Solicito atendimento da diligência até as 16h30 do dia de hoje, 17 de fevereiro de 2025."
+        },
+        {
+          "data_hora": "17/02/2025 14:25:02",
+          "participante": "PREGOEIRO",
+          "mensagem": "Solicito também apresentar certidão de registro da contadora sra Francisca Batista de Lima, uma vez que diverge do contador cadastrado no SPED."
+        },
+        {
+          "data_hora": "17/02/2025 14:41:27",
+          "participante": "FORNECEDOR",
+          "mensagem": "Sr. Pregoeiro, peço uma atenção especial também ao Atestado de capacidade Técnica, que não foi emitido pelo cliente onde foi prestado os serviços e sim por uma Locadora de carro"
+        },
+        {
+          "data_hora": "17/02/2025 14:47:39",
+          "participante": "FORNECEDOR",
+          "mensagem": "Ou seja, se o Orgão não admite subcontratação para execução deste serviço, conforme item 4.5 do Edital, subentende-se que o Atestado de uma subcontratação também não seja suficiente para demostrar tal capacidade"
+        },
+        {
+          "data_hora": "17/02/2025 15:00:21",
+          "participante": "PREGOEIRO",
+          "mensagem": "Prezado, no documento apresentado, a empresa NM SERVIÇOS é a contratada para gerenciamento da empresa emissora do documento. Desta forma, o documento comprova a capacidade da empresa de executar o serviço requerido."
+        },
+        {
+          "data_hora": "17/02/2025 15:01:59",
+          "participante": "PREGOEIRO",
+          "mensagem": "contratada para gerenciamento de estacionamento da empresa emissora do documento*"
+        },
+        {
+          "data_hora": "17/02/2025 15:39:40",
+          "participante": "FORNECEDOR",
+          "mensagem": "Prezados, boa tarde."
+        },
+        {
+          "data_hora": "17/02/2025 15:40:24",
+          "participante": "FORNECEDOR",
+          "mensagem": "Referente ao item 8.2.1.3 b.4 todas as partes foram apresentadas, tais como: Recibo de Entrega do Livro, os Termos de Abertura, Encerramento e Autenticação, além desses itens o que falta?"
+        },
+        {
+          "data_hora": "17/02/2025 15:40:51",
+          "participante": "FORNECEDOR",
+          "mensagem": "Sobre o CRC já está em mãos, mas fico no aguardo referente ao balanço para que eu possa anexar tudo junto"
+        },
+        {
+          "data_hora": "17/02/2025 15:44:16",
+          "participante": "PREGOEIRO",
+          "mensagem": "Não é possível confrontar os dados apresentados no documento do contador (índices) com os dados apresentados no SPED, não constam as páginas referentes ao balanço patrimonial propriamente dito e o demonstrativo de resultados do exercício (DRE)."
+        },
+        {
+          "data_hora": "17/02/2025 15:44:48",
+          "participante": "PREGOEIRO",
+          "mensagem": "Solicito encaminhamento destas páginas para complementação dos dados apresentados."
+        },
+        {
+          "data_hora": "17/02/2025 15:52:12",
+          "participante": "FORNECEDOR",
+          "mensagem": "Prezados, a empresa nos anos de 2023 e 2024 não teve movimentações, por conta disto não constam essas informações no balanço. Notei que de forma equivocada foi anexado o índice incorreto. Se possível gostaria de anexar o índice correto para apreciaçã"
+        },
+        {
+          "data_hora": "17/02/2025 15:55:28",
+          "participante": "FORNECEDOR",
+          "mensagem": "Afim de não perder o prazo anexei os 2 indices (23 e 24) corretos e o CRC da contadora"
+        },
+        {
+          "data_hora": "17/02/2025 16:10:17",
+          "participante": "PREGOEIRO",
+          "mensagem": "Prezado arrematante, observa-se que a empresa não apresentou os índices ou valores no SPED para cálculo/verificação, em dissonância com o item 8.2.1.3 b)."
+        },
+        {
+          "data_hora": "17/02/2025 16:10:35",
+          "participante": "PREGOEIRO",
+          "mensagem": "Na alternativa disposta no item 8.2.1.3 b.1), os novos documentos apresentam Patrimônio Líquido = R$ 0,00. Desta forma, a empresa não atende aos critérios para Habilitação Econômico-Financeira."
+        },
+        {
+          "data_hora": "17/02/2025 16:11:19",
+          "participante": "FORNECEDOR",
+          "mensagem": "A plataforma Sped tem limitações, nesse caso em específico, como não tivemos movimentações, o indice não pode ser emitido pela plataforma"
+        },
+        {
+          "data_hora": "17/02/2025 16:18:00",
+          "participante": "PREGOEIRO",
+          "mensagem": "Foi oportunizado apresentar as páginas do balanço patrimonial e o DRE do SPED, ação não realizada. Bem como, os novos documentos apresentados demonstram irregularidade quanto ao cálculo dos índices e patrimônio líquido R$ 0,00."
+        },
+        {
+          "data_hora": "17/02/2025 16:35:06",
+          "participante": "PREGOEIRO",
+          "mensagem": "Convoco novo arrematante, empresa TOTAL SUPP SUPORTE E SERVICOS LTDA, para que acoste a proposta e documentos de habilitação, conforme edital, até as 10h00 do dia 18 de fevereiro de 2024."
+        },
+        {
+          "data_hora": "17/02/2025 16:35:34",
+          "participante": "PREGOEIRO",
+          "mensagem": "Informo reabertura da sessão as 11h00 do dia 18 de fevereiro de 2024."
+        },
+        {
+          "data_hora": "17/02/2025 16:35:42",
+          "participante": "PREGOEIRO",
+          "mensagem": "2025*"
+        },
+        {
+          "data_hora": "18/02/2025 09:51:19",
+          "participante": "FORNECEDOR",
+          "mensagem": "Prezado Sr. Pregoeiro bom dia, doc's e proposta ajustada anexados com sucesso no sistema. Favor, se possível, confirmar"
+        },
+        {
+          "data_hora": "18/02/2025 10:14:28",
+          "participante": "PREGOEIRO",
+          "mensagem": "Prezados licitantes, informo que acostei ao processo a documentação de habilitação da empresa arrematante, bem como a proposta e página de documentação da empresa no sistema Licitações-E. Retornaremos às 11h00 conforme agendado anteriormente."
+        },
+        {
+          "data_hora": "18/02/2025 10:51:27",
+          "participante": "PREGOEIRO",
+          "mensagem": "Solicito à empresa arrematante analisar viabilidade de redução do valor proposto para R$ 100.000,00."
+        },
+        {
+          "data_hora": "18/02/2025 11:01:02",
+          "participante": "PREGOEIRO",
+          "mensagem": "Prezados licitantes, declaro vencedora a empresa TOTAL SUPP SUPORTE E SERVICOS LTDA, CNPJ 08.454.959/0001-14, por vencer todas as etapas editalícias."
+        }
+      ]
+    }
+  ]
+}
